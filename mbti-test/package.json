@@ -1,7 +1,6 @@
 {
   "name": "mbti-personality-test",
   "version": "1.0.0",
-  "description": "MBTI心理测试网站",
   "type": "module",
   "scripts": {
     "dev": "vite",
