@@ -2,9 +2,10 @@
   "name": "mbti-personality-test",
   "version": "1.0.0",
   "description": "MBTI心理测试网站",
+  "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npx vite build",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -15,14 +16,6 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^4.3.4",
-    "vite": "^4.4.9"
-  }
-}
-{
-  "scripts": {
-    "build": "vite build"
-  },
-  "devDependencies": {
     "vite": "^5.0.0"
   }
 }
