@@ -18,3 +18,11 @@
     "vite": "^4.4.9"
   }
 }
+{
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
